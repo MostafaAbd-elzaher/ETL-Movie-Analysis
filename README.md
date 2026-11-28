@@ -22,12 +22,12 @@ to provide actionable insights.
 ---
 
 ## Project Structure
-- `data/raw/` → Raw datasets (IMDB, Kaggle)
-- `data/cleaned/` → Cleaned datasets ready for analysis
-- `scripts/` → Python scripts for Web Scraping & Data Cleaning
-- `notebooks/` → Jupyter Notebooks
-- `powerbi/` → Power BI dashboard (`dashboard.pbix`)
-- `docs/` → Documentation & screenshots
+- `Sources/` → Data extraction notebooks (SQL, CSV, JSON)
+- `scripts/` → Jupyter Notebooks for data cleaning, merging, and analysis
+- `power bi/` → Power BI dashboard (`.pbix`)
+- `Images/` → Pipeline GIF and dashboard screenshots
+
+> **Dataset Note:** The full raw and cleaned CSV files (~578 MB) are excluded from this repository due to GitHub file size limits. You can download the original datasets from [IMDb / Kaggle](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews).
 
 ---
 
@@ -48,4 +48,5 @@ to provide actionable insights.
 ## How to Run
 1. Clone the repo  
    ```bash
-   git clone https://github.com/YourUsername/ETL-Movie-Analytics.git
+   git clone [https://github.com/MostafaAbd-elzaher/ETL-Movie-Analysis.git](https://github.com/MostafaAbd-elzaher/ETL-Movie-Analysis.git)
+   ```
